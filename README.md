@@ -8,7 +8,7 @@ The pack includes plugins: ValhallaDelay, ValhallaFreqEcho, ValhallaPlate, Valha
 Installation via a single file, no need to download a separate crack. No activation or toggle required; options for VST3, VST2, and AAX are available.
 
 ## Installation
-1. Unzip archive, <a href="https://www.mediafire.com/file/zbhvo3lbvic2hiz/ValhallaDSP+-+bundle+2025.zip/file"> Download here</a> (password: valhalla)
+1. Unzip archive, <a href="https://www.mediafire.com/file/vmy2kzazvzh3iu5/ValhallaDSP+-+bundle+2025.zip/file"> Download here</a> (password: valhalla)
 2. Launch ValhallaDSP bundle 2026.6 CE
 3. Install your choice of VST3, VST2, or AAX
 4. Open FL Studio or other DAW
